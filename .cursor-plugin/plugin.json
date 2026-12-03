@@ -1,0 +1,26 @@
+{
+  "name": "elav8-voice",
+  "displayName": "ELAV8 Voice",
+  "version": "1.0.0",
+  "description": "AI you simply talk to; it responds with actions, not just answers. Manage your ELAV8 Voice tasks, checklists, calendar events, and goals directly from Cursor.",
+  "author": {
+    "name": "ELAV8",
+    "url": "https://elav8.ai",
+    "email": "support@elav8.ai"
+  },
+  "homepage": "https://elav8.ai",
+  "repository": "https://github.com/elav8/elav8-voice-mcp-plugin",
+  "license": "MIT",
+  "logo": "./assets/logo.png",
+  "keywords": [
+    "productivity",
+    "tasks",
+    "checklists",
+    "calendar",
+    "goals",
+    "mcp",
+    "elav8-voice"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

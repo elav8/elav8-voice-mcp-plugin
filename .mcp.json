@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "elav8-voice": {
+      "type": "http",
+      "url": "https://mcp-voice.elav8.ai"
+    }
+  }
+}
