@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.elav8/elav8-voice",
+  "title": "ELAV8 Voice",
+  "description": "Manage ELAV8 Voice tasks, checklists, calendar events, and goals from any AI client over OAuth 2.1.",
+  "version": "1.0.1",
+  "websiteUrl": "https://voice.elav8.ai",
+  "repository": {
+    "url": "https://github.com/elav8/elav8-voice-mcp-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://voice.elav8.ai/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-voice.elav8.ai"
+    }
+  ]
+}
